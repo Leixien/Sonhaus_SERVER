@@ -64,7 +64,7 @@ docker compose up -d --build   # sul server: build del player e del server, avvi
 
 ### Pezzi per te
 
-Ogni milestone ha uno o due pezzi marcati per l'utente (§4).
+Ogni milestone ha uno o due pezzi marcati per l'utente (§4). Per insegnare si carica la skill `rust-tutor` (`.claude/skills/rust-tutor/`); i progressi stanno in `docs/rust-diario.md`.
 
 1. Claude prepara la firma della funzione con `todo!()` e i test che la descrivono, già falliti.
 2. Claude spiega in poche righe cosa deve fare la funzione e i concetti di Rust che servono.
