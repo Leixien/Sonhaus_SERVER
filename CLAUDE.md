@@ -29,7 +29,7 @@ Decide l'architettura e verifica il comportamento; non legge il codice. Sta impa
 
 ## Stack
 
-Rust stabile, edizione 2024. axum su tokio, reqwest con rustls, serde, rusqlite, tracing, argon2 (proposte in §2: si confermano con S0). yt-dlp e Deno nell'immagine Docker.
+Rust stabile, edizione 2024. axum su tokio, reqwest con rustls, serde, rusqlite, tracing, argon2 (accettate in §2, si possono cambiare in corso chiedendo). yt-dlp e Deno nell'immagine Docker.
 
 ## Comandi
 

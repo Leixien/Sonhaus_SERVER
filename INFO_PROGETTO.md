@@ -35,7 +35,9 @@ Il server gira sul server Ubuntu di casa dell'utente, in un container Docker, ed
 - **yt-dlp come componente esterno** per l'audio; tutto il resto è codice proprio, compreso il client di YouTube Music (decisione del 2026-11-25 in `Youtube-REA`).
 - **Il contratto API** resta in `Sonhaus_WEB/INFO_PROGETTO.md` §7 finché questo server non lo implementa tutto.
 
-### Proposte di chi ha scritto queste specifiche (da confermare)
+### Accettate dall'utente il 2026-11-27 (si possono cambiare in corso)
+
+Proposte da chi ha scritto queste specifiche. Valgono finché un lavoro non mostra che conviene altro: in quel caso ci si ferma e si chiede.
 
 | # | Proposta | Motivo |
 |---|---|---|
@@ -251,8 +253,7 @@ Non vanno anticipate nel codice. Se un lavoro ne tocca una, ci si ferma e si chi
 2. **PO token**: se YouTube li richiede anche ai client usati da yt-dlp di default, servono token forniti dall'esterno (PO Token Guide di yt-dlp). È il rischio principale della scelta di yt-dlp.
 3. **Spazio della cache audio**: quanto spazio lasciare (oggi ci sono circa 417 GB liberi) e se eliminare i brani vecchi.
 4. **Notifiche** quando il controllo di yt-dlp fallisce: per esempio attraverso `homelab-notify`, che l'utente ha già.
-5. **Repo su GitHub**: pubblico o privato.
-6. **Più utenti**: struttura del database pronta o no fin da S4.
+5. **Più utenti**: struttura del database pronta o no fin da S4.
 
 ## 12. Fuori perimetro
 
